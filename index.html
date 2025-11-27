@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock + Slider</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body>
+    <!-- CLOCK -->
+    <div class="clock-container">
+      <div id="clock"></div>
+      <div id="ampm"></div>
+    </div>
+
+    <!-- SLIDER -->
+    <section class="slider-section">
+      <div class="slider-wrapper">
+        <div class="slides">
+          <div class="slide active">
+            <img src="src/img/1.jpg" />
+            <div class="slide-text"><p>1 Lorem ipsum...</p></div>
+          </div>
+
+          <div class="slide">
+            <img src="src/img/2.jpg" />
+            <div class="slide-text"><p>2 Lorem ipsum...</p></div>
+          </div>
+
+          <div class="slide">
+            <img src="src/img/3.jpg" />
+            <div class="slide-text"><p>3 Lorem ipsum...</p></div>
+          </div>
+
+          <div class="slide">
+            <img src="src/img/4.jpg" />
+            <div class="slide-text"><p>4 Lorem ipsum...</p></div>
+          </div>
+        </div>
+
+        <div class="slider-nav">
+          <button class="prev">&#10094;</button>
+          <button class="next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <div class="countdown-container">
+      <h2>შემდეგი ლექცია დაიწყება:</h2>
+      <div id="countdown">
+        <span id="days">00</span> დღე <span id="hours">00</span> საათი
+        <span id="minutes">00</span> წუთი
+      </div>
+    </div>
+
+    <script src="src/js/main.js"></script>
+  </body>
+</html>
